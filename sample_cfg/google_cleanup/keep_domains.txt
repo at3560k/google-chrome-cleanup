@@ -1,0 +1,3 @@
+# one thing per line to retain in chrome
+github.com
+google.com
